@@ -70,7 +70,11 @@ function ProjectMedia({ project, theme }: ProjectProps) {
 
 function ProjectDetails({ project, theme }: ProjectProps) {
   const { name, href, description, stack, tint, background, pixelated } = project;
-  const linkLabel = href.includes("github.com") ? "View on GitHub" : "Visit the site";
+  const linkLabel = href.includes("github.com")
+    ? "View on GitHub"
+    : href.includes("itch.io")
+      ? "Play on itch.io"
+      : "Visit the site";
 
   return (
     <div

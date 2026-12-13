@@ -44,6 +44,21 @@ export const projects: Project[] = [
     youtubeId: "LeMoADrzyXs",
   },
   {
+    slug: "ss-sase",
+    name: "S.S. SASE",
+    kind: "Online co-op game",
+    href: "https://ipuggo.itch.io/ss-sase",
+    description:
+      "A chaotic online co-op game where your crew steers, patches, cooks and fights to survive 5 minutes at sea.",
+    stack: ["Unity", "C#", "Go", "Blender"],
+    art: "ship",
+    tint: "#1d3a4c",
+    ink: "#f5c542",
+    background: "/projects/ss-sase/background.jpg",
+    thumbnail: "/projects/ss-sase/thumbnail.png",
+    youtubeId: "6_7JACv8aIk",
+  },
+  {
     slug: "orbital",
     name: "Orbital",
     kind: "3D visualization",

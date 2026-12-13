@@ -1,5 +1,6 @@
 import Image from "next/image";
 import {
+  siBlender,
   siCplusplus,
   siDart,
   siDocker,
@@ -16,6 +17,7 @@ import {
   siTailwindcss,
   siThreedotjs,
   siTypescript,
+  siUnity,
   siVite,
 } from "simple-icons";
 import { Tooltip } from "@/components/tooltip";
@@ -38,10 +40,12 @@ const LOGOS = {
   Go: siGo,
   "C++": siCplusplus,
   Docker: siDocker,
+  Unity: siUnity,
+  Blender: siBlender,
 };
 
 // No icon exists for these, so their name is shown as a wordmark.
-const TEXT_LOGOS = ["gRPC"] as const;
+const TEXT_LOGOS = ["gRPC", "C#"] as const;
 
 // Not a real dependency: Journey to the Eye is a nod to this game, so its logo keeps its color.
 const IMAGE_LOGOS = {

@@ -44,6 +44,9 @@ const MII_BUTTON =
 const ORBITAL_BUTTON =
   "[clip-path:polygon(6px_0,100%_0,100%_calc(100%_-_6px),calc(100%_-_6px)_100%,0_100%,0_6px)] text-xs tracking-[0.08em] uppercase transition-colors";
 
+// The game's own wooden plank sprites, stretched to fit the button.
+const SS_SASE_BUTTON = `${lilitaOne.className} bg-size-[100%_100%] bg-no-repeat tracking-wide text-[#fff5db] [text-shadow:0_2px_0_#3b2a1a] transition-[filter] hover:brightness-115`;
+
 const THEMES: Record<string, PopupTheme> = {
   pokebrowser: {
     surface: `${baloo.className} text-[#173b1c]`,
@@ -89,6 +92,20 @@ const THEMES: Record<string, PopupTheme> = {
     media: "border-2 border-black shadow-[6px_6px_0_#000]",
     stack: "text-black",
     close: `${spaceGrotesk.className} ${SUBSCRIPTOS_BUTTON} bg-white text-black`,
+  },
+  "ss-sase": {
+    surface: `${fredoka.className} text-[#fff5db]`,
+    scrim: "bg-[radial-gradient(ellipse_at_center,#0e2433eb_40%,#0e2433a6_100%)]",
+    title: `${lilitaOne.className} text-5xl text-[#f5c542] md:text-6xl [text-shadow:-2px_-2px_0_#000,2px_-2px_0_#000,-2px_2px_0_#000,2px_2px_0_#000,3px_5px_0_#0009]`,
+    tagline: {
+      text: "Keep the S.S. SASE afloat!",
+      className: `${lilitaOne.className} text-xl tracking-wide text-[#f0cb80]`,
+    },
+    description: "text-lg leading-snug font-medium",
+    link: `${SS_SASE_BUTTON} bg-[url(/projects/ss-sase/plank-link.png)] px-9! py-3.5! text-lg`,
+    media: "rounded-[26px] border-[6px] border-[#93671a] shadow-[0_6px_0_#000]",
+    stack: "text-[#fff5db]",
+    close: `${SS_SASE_BUTTON} bg-[url(/projects/ss-sase/plank-close.png)] px-5! py-2!`,
   },
   "mii-nagement": {
     surface: `${fredoka.className} text-white`,
